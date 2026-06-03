@@ -66,7 +66,7 @@
                     <UnityIcon class="w-10 h-10 m-2 text-white" />
                     <FlutterIcon class="w-10 h-10 m-2 text-white" />
                     <FigmaIcon class="w-10 h-10 m-2 text-white" />
-                    <p class="col-span-4 text-white text-sm text-center mt-2">and more...</p>
+                    <p class="col-span-4 text-white text-sm text-center mb-4">and more...</p>
                 </div>
             </div>  
 
